@@ -1,2 +1,3 @@
-# ledgerleaf-legacy-portal
-Invented project for testing compliance scans
+# Ledgerleaf Legacy Portal
+
+Customer portal of Ledgerleaf, an invented company. Never deploy it.
